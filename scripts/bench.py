@@ -45,7 +45,7 @@ def get_server_pid(host: str, port: str) -> int | None:
 
 
 class RSSPoller(threading.Thread):
-    def __init__(self, pid: int, interval: float = 1.0):
+    def __init__(self, pid: int, interval: float = 0.25):
         super().__init__(daemon=True)
         self.pid = pid
         self.interval = interval
@@ -76,6 +76,7 @@ def stream_one(host: str, port: str, model: str, prompt: str,
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "stream": True,
+        "stream_options": {"include_usage": True},
         "max_tokens": max_tokens,
         **sampling,
     }
@@ -133,7 +134,7 @@ def median(samples: list[dict], key: str) -> float:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--runs", type=int, default=3)
-    parser.add_argument("--max-tokens", type=int, default=256)
+    parser.add_argument("--max-tokens", type=int, default=512)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
 
