@@ -5,7 +5,7 @@ SHELL := /bin/bash
 REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
-.PHONY: help clean install doctor pull-model up down restart status logs
+.PHONY: help clean install doctor pull-model up down restart status logs smoke
 .DEFAULT_GOAL := help
 
 help:           ## Show available targets
@@ -34,6 +34,9 @@ status:         ## Check tmux session + port + /v1/models
 
 logs:           ## Tail llama-server log (last 200 lines)
 	@tail -n 200 results/llama-server.log 2>/dev/null || echo "no log yet — run 'make up' first"
+
+smoke:          ## Short prompt → response + tok/s sanity check
+	@scripts/smoke.sh
 
 clean:          ## Remove llama.cpp build artifacts (model NOT touched)
 	rm -rf third_party/llama.cpp/build
