@@ -38,15 +38,15 @@ else
   log "Brew formulas already present: ${deps[*]}"
 fi
 
-# 4. Hugging Face Hub CLI (pipx is preferred for global CLIs; fall back to pip --user)
+# 4. Hugging Face Hub CLI via pipx (avoids PEP 668 externally-managed Python)
 if ! command -v hf >/dev/null 2>&1; then
-  if command -v pipx >/dev/null 2>&1; then
-    log "Installing huggingface_hub via pipx"
-    pipx install "huggingface_hub[cli,hf_transfer]"
-  else
-    log "pipx not found; installing huggingface_hub via pip --user"
-    python3 -m pip install --user "huggingface_hub[cli,hf_transfer]"
+  if ! command -v pipx >/dev/null 2>&1; then
+    log "Installing pipx via brew"
+    brew install pipx
+    pipx ensurepath >/dev/null
   fi
+  log "Installing huggingface_hub via pipx"
+  pipx install "huggingface_hub[cli,hf_transfer]"
 else
   log "hf CLI already present: $(hf --version 2>&1 | head -1)"
 fi
@@ -54,13 +54,10 @@ fi
 # 5. shellcheck (developer convenience)
 brew list --formula shellcheck >/dev/null 2>&1 || brew install shellcheck
 
-# 6. Ensure llama.cpp submodule is initialized (defensive — a clone without
-#    --recurse-submodules would otherwise hit a confusing "no CMakeLists.txt"
-#    error from cmake below).
-if [[ ! -f "$LLAMA_DIR/CMakeLists.txt" ]]; then
-  log "Initializing llama.cpp submodule"
-  git submodule update --init --recursive third_party/llama.cpp
-fi
+# 6. Ensure llama.cpp submodule (and its nested submodules) are initialized.
+#    No-op in the steady state (sub-second). Self-heals partial-init.
+log "Syncing llama.cpp submodule"
+git submodule update --init --recursive third_party/llama.cpp
 
 # 7. Build llama.cpp (Metal ON, CUDA OFF — Metal is on by default on macOS).
 #    CUDA 13.2 reportedly produces gibberish — irrelevant on Apple Silicon, but
@@ -70,10 +67,9 @@ if [[ -x "$LLAMA_SERVER" ]]; then
   log "llama-server already built at $LLAMA_SERVER — skipping build"
 else
   log "Building llama.cpp (this takes 5–15 minutes on Apple Silicon)"
-  cmake "$LLAMA_DIR" -B "$LLAMA_DIR/build" \
+  cmake -S "$LLAMA_DIR" -B "$LLAMA_DIR/build" \
     -DBUILD_SHARED_LIBS=OFF \
-    -DGGML_METAL=ON \
-    -DLLAMA_CURL=ON
+    -DGGML_METAL=ON
   cmake --build "$LLAMA_DIR/build" --config Release -j --clean-first \
     --target llama-cli llama-server llama-gguf-split
 fi
