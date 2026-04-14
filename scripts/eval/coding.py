@@ -4,6 +4,13 @@
 For each task: send prompt, save response as solution.py in a tmpdir,
 run the verifier in a subprocess with PYTHONPATH=tmpdir. Pass = exit 0.
 Aggregates pass/fail and writes results/eval/coding-YYYY-MM-DD.json.
+
+SECURITY MODEL: This script EXECUTES arbitrary Python written by the model
+under the current user's UID. Subprocess env is scrubbed to a minimal
+allow-list (PATH/HOME/LANG/LC_ALL/PYTHONPATH) to limit credential exposure,
+but there is NO sandbox. Only run against a model you trust on a
+single-user dev machine. Do NOT wire into CI without a real sandbox
+(bwrap / firejail / docker run --rm --network=none).
 """
 
 from __future__ import annotations
@@ -57,13 +64,22 @@ def call_model(host: str, port: str, model: str, prompt: str,
 def run_task(task: dict, host: str, port: str, model: str, sampling: dict) -> dict:
     raw = call_model(host, port, model, task["prompt"], sampling)
     code = strip_fences(raw)
+    if not code.strip():
+        return {
+            "id": task["id"],
+            "passed": False,
+            "stderr": "model returned empty response",
+            "raw_response_head": raw[:200],
+        }
     with tempfile.TemporaryDirectory() as td:
         sol_path = Path(td) / "solution.py"
         sol_path.write_text(code)
+        safe_env = {k: os.environ[k] for k in ("PATH", "HOME", "LANG", "LC_ALL") if k in os.environ}
+        safe_env["PYTHONPATH"] = td
         proc = subprocess.run(
             [sys.executable, "-c", task["verifier"]],
             cwd=td,
-            env={**os.environ, "PYTHONPATH": td},
+            env=safe_env,
             capture_output=True,
             text=True,
             timeout=15,
@@ -96,6 +112,11 @@ def main() -> int:
     task_files = sorted(args.tasks_dir.glob("*.json"))
     if not task_files:
         sys.exit(f"no tasks found in {args.tasks_dir}")
+
+    try:
+        urllib.request.urlopen(f"http://{host}:{port}/v1/models", timeout=5).read()
+    except Exception as e:  # noqa: BLE001
+        sys.exit(f"llama-server not reachable on {host}:{port}: {e}. run 'make up' first.")
 
     results = []
     t0 = time.time()

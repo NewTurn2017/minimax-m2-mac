@@ -1,5 +1,5 @@
 {
   "id": "10_caesar",
   "prompt": "Write a Python function `caesar(text, shift)` that applies a Caesar cipher to ASCII letters in `text` (preserving case), leaving non-letters unchanged. `shift` may be any integer. Return ONLY the function.",
-  "verifier": "from solution import caesar; assert caesar('abc',1)=='bcd'; assert caesar('XYZ',3)=='ABC'; assert caesar('Hello, World!',13)=='Uryyb, Jbeyq!'; assert caesar('abc',-1)=='zab'"
+  "verifier": "from solution import caesar; assert caesar('abc',1)=='bcd'; assert caesar('XYZ',3)=='ABC'; assert caesar('Hello, World!',13)=='Uryyb, Jbeyq!'; assert caesar('abc',-1)=='zab'; assert caesar('z',1)=='a'; assert caesar('a',26)=='a'"
 }
