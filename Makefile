@@ -5,7 +5,7 @@ SHELL := /bin/bash
 REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
-.PHONY: help clean install
+.PHONY: help clean install doctor
 .DEFAULT_GOAL := help
 
 help:           ## Show available targets
@@ -14,6 +14,9 @@ help:           ## Show available targets
 
 install:        ## brew deps + llama.cpp Metal build (idempotent)
 	@scripts/install.sh
+
+doctor:         ## Preflight: brew, xcode, disk, RAM, build, model shards
+	@scripts/doctor.sh
 
 clean:          ## Remove llama.cpp build artifacts (model NOT touched)
 	rm -rf third_party/llama.cpp/build
