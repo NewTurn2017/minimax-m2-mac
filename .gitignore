@@ -1,0 +1,22 @@
+# build artifacts
+third_party/llama.cpp/build/
+
+# downloaded scrapes (Firecrawl cache)
+.firecrawl/
+
+# logs
+*.log
+results/**/*.log
+
+# local overrides
+configs/m27.env.local
+configs/m27.env.bak
+.env.local
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
