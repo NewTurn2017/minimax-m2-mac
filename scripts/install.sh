@@ -77,4 +77,12 @@ fi
 [[ -x "$LLAMA_SERVER" ]] || { err "llama-server missing after build: $LLAMA_SERVER"; exit 1; }
 log "llama-server: $("$LLAMA_SERVER" --version 2>&1 | head -1)"
 
+# 8. Remind about iogpu persistence if the LaunchDaemon is missing.
+#    Not auto-installed here because persist-iogpu.sh needs sudo; we keep
+#    install.sh non-interactive and let the user opt in explicitly.
+if [[ ! -f "/Library/LaunchDaemons/local.m27.iogpu-wired-limit.plist" ]]; then
+  log "TIP: run 'make persist-iogpu' to pin iogpu.wired_limit_mb across reboots"
+  log "     (required for 65k ctx; 'make doctor' will FAIL until this is set)"
+fi
+
 log "Install complete."

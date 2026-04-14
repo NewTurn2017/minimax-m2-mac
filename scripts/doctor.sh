@@ -42,6 +42,15 @@ else
   warn "memory: ${mem_gb} GB — UD-IQ4_XS needs ≥120 GB headroom"
 fi
 
+# iogpu.wired_limit_mb — Apple's default (~88% of RAM) is too low for 65k ctx.
+iogpu_cur="$(sysctl -n iogpu.wired_limit_mb 2>/dev/null || echo 0)"
+if [[ "$iogpu_cur" -ge "${IOGPU_WIRED_LIMIT_MB:-0}" ]] && [[ "$iogpu_cur" -gt 0 ]]; then
+  pass "iogpu.wired_limit_mb: $iogpu_cur (≥ $IOGPU_WIRED_LIMIT_MB)"
+else
+  fail "iogpu.wired_limit_mb: $iogpu_cur (need ≥ $IOGPU_WIRED_LIMIT_MB for 65k ctx)" \
+    "run: make persist-iogpu"
+fi
+
 # P-core count (informational; THREADS auto-detects from this)
 pcores="$(sysctl -n hw.perflevel0.physicalcpu 2>/dev/null || echo 0)"
 if [[ "$pcores" -gt 0 ]]; then

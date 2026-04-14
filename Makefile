@@ -5,7 +5,7 @@ SHELL := /bin/bash
 REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
-.PHONY: help clean install doctor pull-model up down restart status logs smoke bench eval
+.PHONY: help clean install doctor pull-model up down restart status logs smoke bench eval persist-iogpu
 .DEFAULT_GOAL := help
 
 help:           ## Show available targets
@@ -20,6 +20,9 @@ pull-model:     ## Download UD-IQ4_XS GGUF shards (~108 GB, resume-safe)
 
 doctor:         ## Preflight: brew, xcode, disk, RAM, build, model shards
 	@scripts/doctor.sh
+
+persist-iogpu:  ## Install LaunchDaemon that pins iogpu.wired_limit_mb at boot (sudo)
+	@scripts/persist-iogpu.sh
 
 up:             ## Start llama-server in tmux session "m27"
 	@scripts/up.sh
