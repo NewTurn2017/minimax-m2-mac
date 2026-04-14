@@ -1,0 +1,804 @@
+You are reviewing a large Python codebase. For the following list of considerations, briefly state how you would inspect each one. Be concise.
+
+1. Module 1: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+2. Module 2: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+3. Module 3: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+4. Module 4: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+5. Module 5: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+6. Module 6: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+7. Module 7: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+8. Module 8: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+9. Module 9: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+10. Module 10: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+11. Module 11: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+12. Module 12: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+13. Module 13: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+14. Module 14: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+15. Module 15: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+16. Module 16: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+17. Module 17: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+18. Module 18: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+19. Module 19: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+20. Module 20: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+21. Module 21: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+22. Module 22: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+23. Module 23: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+24. Module 24: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+25. Module 25: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+26. Module 26: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+27. Module 27: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+28. Module 28: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+29. Module 29: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+30. Module 30: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+31. Module 31: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+32. Module 32: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+33. Module 33: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+34. Module 34: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+35. Module 35: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+36. Module 36: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+37. Module 37: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+38. Module 38: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+39. Module 39: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+40. Module 40: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+41. Module 41: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+42. Module 42: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+43. Module 43: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+44. Module 44: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+45. Module 45: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+46. Module 46: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+47. Module 47: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+48. Module 48: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+49. Module 49: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+50. Module 50: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+51. Module 51: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+52. Module 52: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+53. Module 53: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+54. Module 54: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+55. Module 55: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+56. Module 56: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+57. Module 57: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+58. Module 58: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+59. Module 59: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+60. Module 60: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+61. Module 61: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+62. Module 62: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+63. Module 63: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+64. Module 64: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+65. Module 65: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+66. Module 66: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+67. Module 67: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+68. Module 68: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+69. Module 69: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+70. Module 70: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+71. Module 71: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+72. Module 72: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+73. Module 73: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+74. Module 74: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+75. Module 75: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+76. Module 76: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+77. Module 77: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+78. Module 78: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+79. Module 79: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+80. Module 80: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+81. Module 81: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+82. Module 82: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+83. Module 83: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+84. Module 84: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+85. Module 85: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+86. Module 86: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+87. Module 87: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+88. Module 88: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+89. Module 89: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+90. Module 90: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+91. Module 91: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+92. Module 92: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+93. Module 93: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+94. Module 94: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+95. Module 95: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+96. Module 96: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+97. Module 97: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+98. Module 98: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+99. Module 99: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+100. Module 100: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+101. Module 101: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+102. Module 102: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+103. Module 103: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+104. Module 104: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+105. Module 105: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+106. Module 106: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+107. Module 107: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+108. Module 108: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+109. Module 109: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+110. Module 110: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+111. Module 111: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+112. Module 112: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+113. Module 113: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+114. Module 114: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+115. Module 115: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+116. Module 116: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+117. Module 117: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+118. Module 118: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+119. Module 119: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+120. Module 120: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+121. Module 121: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+122. Module 122: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+123. Module 123: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+124. Module 124: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+125. Module 125: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+126. Module 126: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+127. Module 127: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+128. Module 128: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+129. Module 129: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+130. Module 130: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+131. Module 131: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+132. Module 132: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+133. Module 133: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+134. Module 134: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+135. Module 135: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+136. Module 136: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+137. Module 137: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+138. Module 138: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+139. Module 139: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+140. Module 140: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+141. Module 141: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+142. Module 142: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+143. Module 143: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+144. Module 144: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+145. Module 145: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+146. Module 146: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+147. Module 147: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+148. Module 148: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+149. Module 149: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+150. Module 150: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+151. Module 151: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+152. Module 152: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+153. Module 153: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+154. Module 154: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+155. Module 155: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+156. Module 156: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+157. Module 157: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+158. Module 158: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+159. Module 159: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+160. Module 160: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+161. Module 161: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+162. Module 162: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+163. Module 163: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+164. Module 164: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+165. Module 165: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+166. Module 166: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+167. Module 167: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+168. Module 168: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+169. Module 169: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+170. Module 170: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+171. Module 171: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+172. Module 172: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+173. Module 173: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+174. Module 174: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+175. Module 175: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+176. Module 176: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+177. Module 177: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+178. Module 178: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+179. Module 179: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+180. Module 180: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+181. Module 181: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+182. Module 182: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+183. Module 183: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+184. Module 184: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+185. Module 185: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+186. Module 186: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+187. Module 187: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+188. Module 188: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+189. Module 189: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+190. Module 190: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+191. Module 191: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+192. Module 192: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+193. Module 193: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+194. Module 194: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+195. Module 195: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+196. Module 196: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+197. Module 197: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+198. Module 198: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+199. Module 199: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+200. Module 200: assess naming consistency, public API surface, unused imports,
+   cyclomatic complexity of the top three functions, presence of type hints,
+   docstring coverage, test colocation, and dependency direction relative to
+   the rest of the package. Note any anti-patterns you would flag in review.
+
+Now produce a one-paragraph summary.

@@ -1,0 +1,6 @@
+Refactor this snippet to use a list comprehension and explain why:
+
+result = []
+for x in nums:
+    if x > 0:
+        result.append(x * 2)
