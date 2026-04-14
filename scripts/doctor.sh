@@ -81,6 +81,13 @@ else
   fail "python3 missing" "install Python 3.11+"
 fi
 
+# openai SDK (required by scripts/eval/tools.py)
+if python3 -c 'import openai' 2>/dev/null; then
+  pass "python: openai $(python3 -c 'import openai;print(openai.__version__)')"
+else
+  warn "python: openai SDK not installed (needed for 'make eval' tool-calling test)"
+fi
+
 # llama.cpp submodule (sources)
 if [[ -f "$LLAMA_DIR/CMakeLists.txt" ]]; then
   submodule_sha="$(git -C "$LLAMA_DIR" rev-parse --short HEAD 2>/dev/null || echo unknown)"

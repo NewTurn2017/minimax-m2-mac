@@ -13,5 +13,11 @@ export LLAMA_HOST LLAMA_PORT ALIAS TEMP TOP_P TOP_K MIN_P REPO_ROOT
 DATE_TAG="$(date +%Y-%m-%d)"
 mkdir -p "$LOG_DIR/eval"
 
+rc=0
+set +e
 python3 scripts/eval/coding.py --out "$LOG_DIR/eval/coding-${DATE_TAG}.json"
+rc=$(( rc | $? ))
 python3 scripts/eval/tools.py  --out "$LOG_DIR/eval/tools-${DATE_TAG}.json"
+rc=$(( rc | $? ))
+set -e
+exit "$rc"

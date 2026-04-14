@@ -65,7 +65,7 @@ CREATE_USER_TOOL = {
                         "age": {"type": "integer"},
                         "country": {"type": "string"},
                     },
-                    "required": ["age"],
+                    "required": ["age", "country"],
                 },
             },
             "required": ["name", "email", "profile"],
@@ -176,7 +176,11 @@ def main() -> int:
     host = os.environ["LLAMA_HOST"]
     port = os.environ["LLAMA_PORT"]
     model = os.environ["ALIAS"]
-    client = OpenAI(base_url=f"http://{host}:{port}/v1", api_key="sk-no-key-required")
+    client = OpenAI(
+        base_url=f"http://{host}:{port}/v1",
+        api_key="sk-no-key-required",
+        timeout=60.0,
+    )
 
     results = []
     t0 = time.time()
