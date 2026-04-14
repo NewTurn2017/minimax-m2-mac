@@ -1,0 +1,5 @@
+{
+  "id": "05_flatten",
+  "prompt": "Write a Python function `flatten(xs)` that recursively flattens an arbitrarily nested list into a flat list, preserving order. Strings should NOT be flattened into characters. Return ONLY the function.",
+  "verifier": "from solution import flatten; assert flatten([1,[2,[3,[4]]],5])==[1,2,3,4,5]; assert flatten([])==[]; assert flatten(['ab',['cd']])==['ab','cd']"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "02_fizzbuzz",
+  "prompt": "Write a Python function `fizzbuzz(n)` that returns a list of strings for i in 1..n: 'FizzBuzz' if divisible by 15, 'Fizz' if 3, 'Buzz' if 5, else str(i). Return ONLY the function.",
+  "verifier": "from solution import fizzbuzz; r=fizzbuzz(15); assert r[0]=='1' and r[2]=='Fizz' and r[4]=='Buzz' and r[14]=='FizzBuzz' and len(r)==15"
+}

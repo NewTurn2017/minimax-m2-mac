@@ -1,0 +1,5 @@
+{
+  "id": "03_reverse_string",
+  "prompt": "Write a Python function `reverse(s)` that returns the reverse of string `s` without using slice notation `[::-1]`. Return ONLY the function.",
+  "verifier": "from solution import reverse; import inspect; src=inspect.getsource(reverse); assert '[::-1]' not in src; assert reverse('hello')=='olleh' and reverse('')==''"
+}

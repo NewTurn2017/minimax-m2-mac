@@ -1,0 +1,5 @@
+{
+  "id": "08_balanced_parens",
+  "prompt": "Write a Python function `is_balanced(s)` that returns True if the parentheses, brackets, and braces in string `s` are balanced and properly nested, False otherwise. Other characters are ignored. Return ONLY the function.",
+  "verifier": "from solution import is_balanced; assert is_balanced('(a[b]{c})'); assert is_balanced(''); assert not is_balanced('(['); assert not is_balanced('([)]')"
+}

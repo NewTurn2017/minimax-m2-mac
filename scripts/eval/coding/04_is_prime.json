@@ -1,0 +1,5 @@
+{
+  "id": "04_is_prime",
+  "prompt": "Write a Python function `is_prime(n)` that returns True if n is a prime integer ≥2 and False otherwise (including for n<2). Return ONLY the function.",
+  "verifier": "from solution import is_prime; assert is_prime(2) and is_prime(13) and is_prime(97); assert not is_prime(1) and not is_prime(0) and not is_prime(15) and not is_prime(-3)"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "07_word_count",
+  "prompt": "Write a Python function `word_count(text)` that returns a dict mapping each whitespace-separated token (lowercased) to its frequency in `text`. Return ONLY the function.",
+  "verifier": "from solution import word_count; r=word_count('The quick brown fox the LAZY fox'); assert r['the']==2 and r['fox']==2 and r['quick']==1 and r['lazy']==1"
+}

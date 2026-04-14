@@ -5,7 +5,7 @@ SHELL := /bin/bash
 REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
-.PHONY: help clean install doctor pull-model up down restart status logs smoke bench
+.PHONY: help clean install doctor pull-model up down restart status logs smoke bench eval
 .DEFAULT_GOAL := help
 
 help:           ## Show available targets
@@ -40,6 +40,9 @@ smoke:          ## Short prompt → response + tok/s sanity check
 
 bench:          ## PP/TG/TTFT/RSS → results/bench/bench-YYYY-MM-DD.json
 	@scripts/bench.sh
+
+eval:           ## Code mini-eval (Task 13) + tool-calling (added in Task 14)
+	@scripts/eval-coding.sh
 
 clean:          ## Remove llama.cpp build artifacts (model NOT touched)
 	rm -rf third_party/llama.cpp/build

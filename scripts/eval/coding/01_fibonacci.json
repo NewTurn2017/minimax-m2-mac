@@ -1,0 +1,5 @@
+{
+  "id": "01_fibonacci",
+  "prompt": "Write a Python function `fib(n)` that returns the n-th Fibonacci number with fib(0)=0 and fib(1)=1. Return ONLY the function definition, no prose, no markdown fences.",
+  "verifier": "from solution import fib; assert fib(0)==0 and fib(1)==1 and fib(10)==55 and fib(20)==6765"
+}

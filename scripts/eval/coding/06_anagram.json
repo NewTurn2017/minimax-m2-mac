@@ -1,0 +1,5 @@
+{
+  "id": "06_anagram",
+  "prompt": "Write a Python function `is_anagram(a, b)` that returns True iff strings `a` and `b` are anagrams of each other ignoring case but counting whitespace as significant. Return ONLY the function.",
+  "verifier": "from solution import is_anagram; assert is_anagram('Listen','Silent'); assert not is_anagram('hello','world'); assert not is_anagram('a b','ab')"
+}

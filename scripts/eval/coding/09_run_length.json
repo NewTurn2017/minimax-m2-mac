@@ -1,0 +1,5 @@
+{
+  "id": "09_run_length",
+  "prompt": "Write a Python function `rle_encode(s)` that returns the run-length encoding of string `s` as a list of (char, count) tuples. Example: 'aaabbc' → [('a',3),('b',2),('c',1)]. Return ONLY the function.",
+  "verifier": "from solution import rle_encode; assert rle_encode('aaabbc')==[('a',3),('b',2),('c',1)]; assert rle_encode('')==[]; assert rle_encode('z')==[('z',1)]"
+}
