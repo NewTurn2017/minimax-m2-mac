@@ -2,7 +2,7 @@
 # All targets delegate to scripts/*.sh; per-target docstrings are in `## ` comments.
 
 SHELL := /bin/bash
-REPO_ROOT := $(shell git rev-parse --show-toplevel)
+REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
 .PHONY: help clean
