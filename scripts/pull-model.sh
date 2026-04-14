@@ -17,6 +17,10 @@ if ! command -v hf >/dev/null 2>&1; then
   exit 1
 fi
 
+: "${MODEL_REPO:?MODEL_REPO not set in configs/m27.env}"
+: "${MODEL_QUANT:?MODEL_QUANT not set in configs/m27.env}"
+: "${MODEL_DIR:?MODEL_DIR not set in configs/m27.env}"
+
 mkdir -p "$MODEL_DIR"
 
 # Already complete? (4 shards present)
@@ -45,6 +49,8 @@ if [[ "$final" -ne 4 ]]; then
   err "Expected 4 shards, found $final in $MODEL_DIR/$MODEL_QUANT"
   exit 1
 fi
+
+[[ -f "$MODEL_SHARD_PATH" ]] || { err "First shard missing at expected path: $MODEL_SHARD_PATH"; exit 1; }
 
 log "Done: 4/4 shards present at $MODEL_DIR/$MODEL_QUANT"
 log "Total size: $(du -sh "$MODEL_DIR/$MODEL_QUANT" | cut -f1)"
