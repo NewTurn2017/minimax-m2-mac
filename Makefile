@@ -33,7 +33,7 @@ status:         ## Check tmux session + port + /v1/models
 	@scripts/status.sh
 
 logs:           ## Tail llama-server log (last 200 lines)
-	@tail -n 200 results/llama-server.log 2>/dev/null || echo "no log yet — run 'make up' first"
+	@tail -n 200 $(REPO_ROOT)/results/llama-server.log 2>/dev/null || echo "no log yet — run 'make up' first"
 
 smoke:          ## Short prompt → response + tok/s sanity check
 	@scripts/smoke.sh
