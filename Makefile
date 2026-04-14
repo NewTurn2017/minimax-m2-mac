@@ -5,7 +5,7 @@ SHELL := /bin/bash
 REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
-.PHONY: help clean install doctor pull-model
+.PHONY: help clean install doctor pull-model up
 .DEFAULT_GOAL := help
 
 help:           ## Show available targets
@@ -20,6 +20,9 @@ pull-model:     ## Download UD-IQ4_XS GGUF shards (~108 GB, resume-safe)
 
 doctor:         ## Preflight: brew, xcode, disk, RAM, build, model shards
 	@scripts/doctor.sh
+
+up:             ## Start llama-server in tmux session "m27"
+	@scripts/up.sh
 
 clean:          ## Remove llama.cpp build artifacts (model NOT touched)
 	rm -rf third_party/llama.cpp/build
