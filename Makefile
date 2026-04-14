@@ -41,7 +41,7 @@ smoke:          ## Short prompt → response + tok/s sanity check
 bench:          ## PP/TG/TTFT/RSS → results/bench/bench-YYYY-MM-DD.json
 	@scripts/bench.sh
 
-eval:           ## Code mini-eval (Task 13) + tool-calling (added in Task 14)
+eval:           ## Code mini-eval (≥7/10) + tool-calling success (≥12/15)
 	@scripts/eval-coding.sh
 
 clean:          ## Remove llama.cpp build artifacts (model NOT touched)

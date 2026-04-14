@@ -14,3 +14,4 @@ DATE_TAG="$(date +%Y-%m-%d)"
 mkdir -p "$LOG_DIR/eval"
 
 python3 scripts/eval/coding.py --out "$LOG_DIR/eval/coding-${DATE_TAG}.json"
+python3 scripts/eval/tools.py  --out "$LOG_DIR/eval/tools-${DATE_TAG}.json"
