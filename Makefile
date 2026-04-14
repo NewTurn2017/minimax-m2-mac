@@ -5,7 +5,7 @@ SHELL := /bin/bash
 REPO_ROOT := $(patsubst %/,%,$(abspath $(dir $(lastword $(MAKEFILE_LIST)))))
 export REPO_ROOT
 
-.PHONY: help clean install doctor
+.PHONY: help clean install doctor pull-model
 .DEFAULT_GOAL := help
 
 help:           ## Show available targets
@@ -14,6 +14,9 @@ help:           ## Show available targets
 
 install:        ## brew deps + llama.cpp Metal build (idempotent)
 	@scripts/install.sh
+
+pull-model:     ## Download UD-IQ4_XS GGUF shards (~108 GB, resume-safe)
+	@scripts/pull-model.sh
 
 doctor:         ## Preflight: brew, xcode, disk, RAM, build, model shards
 	@scripts/doctor.sh
