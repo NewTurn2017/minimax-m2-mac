@@ -34,7 +34,7 @@ response=$(curl -fsS -m 120 "http://${LLAMA_HOST}:${LLAMA_PORT}/v1/chat/completi
   "messages": [{"role": "user", "content": "$PROMPT"}],
   "temperature": $TEMP,
   "top_p": $TOP_P,
-  "max_tokens": 256
+  "max_tokens": 2048
 }
 EOF
 )
