@@ -22,7 +22,7 @@ fi
 # 2. tmux session exists but port not open → zombie, kill it first
 if tmux has-session -t "$TMUX_SESSION" 2>/dev/null; then
   log "tmux session '$TMUX_SESSION' exists but port :$LLAMA_PORT not listening — killing zombie session"
-  tmux kill-session -t "$TMUX_SESSION"
+  tmux kill-session -t "$TMUX_SESSION" 2>/dev/null || true
 fi
 
 # 3. Preconditions
@@ -39,7 +39,7 @@ log "Model: $MODEL_SHARD_PATH"
 log "Context: $CTX, KV: $KV_TYPE_K/$KV_TYPE_V, parallel: $LLAMA_PARALLEL, threads: $THREADS"
 
 # 4. Build the command (single string for tmux, args quoted)
-CMD="\"$LLAMA_SERVER\" \
+INNER_CMD="\"$LLAMA_SERVER\" \
   --model \"$MODEL_SHARD_PATH\" \
   --alias \"$ALIAS\" \
   --host \"$LLAMA_HOST\" --port \"$LLAMA_PORT\" \
@@ -53,11 +53,14 @@ CMD="\"$LLAMA_SERVER\" \
   --jinja \
   2>&1 | tee -a \"$LOG_FILE\""
 
+CMD="bash -c 'set -o pipefail; $INNER_CMD'"
+
 tmux new-session -d -s "$TMUX_SESSION" "$CMD"
 
-# 5. Wait for /v1/models to respond (up to 90s — model load can take a minute)
-log "Waiting for /v1/models to respond (timeout 90s)…"
-for i in $(seq 1 90); do
+# 5. Wait for /v1/models to respond (cold load of 108 GB shard can take ~60–120s)
+READY_TIMEOUT="${READY_TIMEOUT:-120}"
+log "Waiting for /v1/models to respond (timeout ${READY_TIMEOUT}s)…"
+for i in $(seq 1 "$READY_TIMEOUT"); do
   if curl -fsS -m 1 "http://${LLAMA_HOST}:${LLAMA_PORT}/v1/models" >/dev/null 2>&1; then
     log "Server is up after ${i}s. Endpoint: http://${LLAMA_HOST}:${LLAMA_PORT}/v1"
     log "Logs: $LOG_FILE  (or run 'make logs')"
@@ -66,6 +69,6 @@ for i in $(seq 1 90); do
   sleep 1
 done
 
-err "Server did not become ready within 90s."
+err "Server did not become ready within ${READY_TIMEOUT}s."
 err "Check: make logs   |   tmux attach -t $TMUX_SESSION   |   tail -50 $LOG_FILE"
 exit 1
